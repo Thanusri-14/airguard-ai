@@ -1,0 +1,16 @@
+city,horizon_hours,random_forest_mae,random_forest_rmse,baseline_mae,best_method
+Bengaluru,1,3.208,4.737,2.706,Persistence Baseline
+Bengaluru,6,14.843,18.218,10.687,Persistence Baseline
+Bengaluru,24,11.473,14.822,11.749,Random Forest
+Chennai,1,3.642,5.708,1.394,Persistence Baseline
+Chennai,6,11.246,13.076,6.316,Persistence Baseline
+Chennai,24,16.122,19.044,12.771,Persistence Baseline
+Delhi,1,33.006,60.897,16.44,Persistence Baseline
+Delhi,6,55.502,87.279,67.055,Random Forest
+Delhi,24,87.554,123.304,55.354,Persistence Baseline
+Hyderabad,1,2.63,4.085,2.803,Random Forest
+Hyderabad,6,9.509,11.756,11.493,Random Forest
+Hyderabad,24,12.771,15.59,9.513,Persistence Baseline
+Mumbai,1,3.729,6.813,4.124,Random Forest
+Mumbai,6,10.457,14.372,12.668,Random Forest
+Mumbai,24,14.674,19.775,17.135,Random Forest
